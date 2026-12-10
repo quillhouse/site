@@ -9,6 +9,7 @@ import {
 import type { Route } from "./+types/root";
 import { SiteHeader } from "./components/SiteHeader";
 import { SiteFooter } from "./components/SiteFooter";
+import { SITE_URL } from "./lib/site";
 import "./app.css";
 
 export const links: Route.LinksFunction = () => [
@@ -22,6 +23,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
 				<meta charSet="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
 				<meta property="og:site_name" content="Quillhouse" />
+				<meta property="og:image" content={`${SITE_URL}/og-image.png`} />
+				<meta property="og:image:width" content="1200" />
+				<meta property="og:image:height" content="630" />
+				<meta name="twitter:card" content="summary_large_image" />
 				<Meta />
 				<Links />
 			</head>

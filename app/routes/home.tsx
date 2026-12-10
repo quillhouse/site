@@ -1,14 +1,18 @@
 import { Link } from "react-router";
 import type { Route } from "./+types/home";
-import { canonical } from "../lib/site";
+import { canonical, SITE_URL } from "../lib/site";
+
+const TITLE = "Quillhouse — B2B content that sales teams actually use";
+const DESCRIPTION =
+	"Quillhouse is a Portland content agency writing case studies, white papers and editorial programs for B2B software and services companies.";
 
 export const meta: Route.MetaFunction = () => [
-	{ title: "Quillhouse — B2B content that sales teams actually use" },
-	{
-		name: "description",
-		content:
-			"Quillhouse is a Portland content agency writing case studies, white papers and editorial programs for B2B software and services companies.",
-	},
+	{ title: TITLE },
+	{ name: "description", content: DESCRIPTION },
+	{ property: "og:title", content: TITLE },
+	{ property: "og:description", content: DESCRIPTION },
+	{ property: "og:type", content: "website" },
+	{ property: "og:url", content: `${SITE_URL}/` },
 	canonical("/"),
 ];
 
