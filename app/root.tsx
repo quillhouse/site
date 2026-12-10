@@ -21,6 +21,12 @@ export function Layout({ children }: { children: React.ReactNode }) {
 			<head>
 				<meta charSet="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
+				{/* Letter */}
+				<script
+					dangerouslySetInnerHTML={{
+						__html: `(function(w,d){var h=null;try{var l=w.localStorage,p=JSON.parse(l.getItem("lv:vp:"+"lv_pub_3x9xbyrvd2n0xi5g9493sbdb")||"[]"),q=(location.pathname||"/").replace(/\\/{2,}/g,"/").replace(/(.)\\/+$/,"$1");if(p.indexOf(q)>=0){w.__lvHeld=1;h=d.createElement("style");h.textContent="html{opacity:0!important}";d.head.appendChild(h)}}catch(e){}w.__lvReveal=function(){if(h&&h.parentNode)h.parentNode.removeChild(h);h=null};setTimeout(function(){if(h)w.__lvLate=1;w.__lvReveal()},300);var s=d.createElement("script");s.src="https://lettervisit.com/v.js?k=lv_pub_3x9xbyrvd2n0xi5g9493sbdb";s.async=true;s.setAttribute("data-key","lv_pub_3x9xbyrvd2n0xi5g9493sbdb");s.onerror=w.__lvReveal;d.head.appendChild(s)})(window,document)`,
+					}}
+				/>
 				<meta property="og:site_name" content="Quillhouse" />
 				<Meta />
 				<Links />
